@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mjosta’s Tech</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0b0b0b;
+    color:white;
+}
+
+header{
+    padding:80px 20px;
+    text-align:center;
+    background:linear-gradient(135deg,#111,#1f1f1f);
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+    color:#00e5ff;
+}
+
+header p{
+    font-size:1.3rem;
+    color:#ccc;
+}
+
+section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    max-width:900px;
+    margin:auto;
+}
+
+.card{
+    background:#1c1c1c;
+    padding:30px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 15px #00e5ff44;
+}
+
+.card h3{
+    color:#00e5ff;
+}
+
+.contact{
+    background:#121212;
+}
+
+.contact p{
+    font-size:1.1rem;
+}
+
+footer{
+    padding:20px;
+    text-align:center;
+    color:#888;
+}
+
+/* WhatsApp Button */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 20px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Mjosta’s Tech Company</h1>
+    <p>We build, launch & grow brands online</p>
+</header>
+
+<section>
+    <h2>What We Do</h2>
+
+    <div class="services">
+        <div class="card">
+            <h3>Websites</h3>
+            <p>Modern, fast & mobile-friendly business websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>Landing Pages</h3>
+            <p>High-converting pages for ads & promotions.</p>
+        </div>
+
+        <div class="card">
+            <h3>Digital Marketing</h3>
+            <p>Grow your brand with smart online strategies.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p>📱 WhatsApp: 75198960</p>
+    <p>📧 Email: nellyjoe.2006@gmail.com</p>
+</section>
+
+<footer>
+    © 2026 Mjosta’s Tech Company — All Rights Reserved
+</footer>
+
+<a class="whatsapp" href="https://wa.me/26775198960" target="_blank">
+Chat on WhatsApp
+</a>
+
+</body>
+</html>
